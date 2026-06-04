@@ -1,0 +1,1800 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>neo</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260604210919MHMEF8</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>2026060421091970I6OT</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>Contamos quiénes somos</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_subtitle</key>
+    <value>Historias, culturas y palabras</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Juan José Fernández Pedrajas</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>Bienvenidos a este proyecto del aula ATAL. A través de diferentes actividades vamos a conocer mejor nuestras historias personales, culturas, lenguas y países de origen. Trabajaremos el español como lengua de comunicación, desarrollando la expresión oral, escrita y digital mediante actividades cooperativas y el uso responsable de la tecnología. El proyecto finalizará con una presentación oral donde cada alumno o grupo compartirá su trabajo con el resto de la clase.</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>neo</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1780600086683</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-mpzvbfuv-fmhghl4e7</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Inicio</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Inicio</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Inicio</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpzvbfuv-fmhghl4e7</odePageId>
+      <odeBlockId>block-1780124038183-6ar820eqm</odeBlockId>
+      <blockName>Contamos quiénes somos: historias, culturas y palabras</blockName>
+      <iconName>present</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpzvbfuv-fmhghl4e7</odePageId>
+          <odeBlockId>block-1780124038183-6ar820eqm</odeBlockId>
+          <odeIdeviceId>idevice-1780124038182-2wqq0693q</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Bienvenidos a este proyecto del aula ATAL.</p>
+<p>A través de diferentes actividades vamos a conocer mejor nuestras historias personales, culturas, lenguas y países de origen.</p>
+<p>Trabajaremos el español como lengua de comunicación, desarrollando la expresión oral, escrita y digital mediante actividades cooperativas y el uso responsable de la tecnología.</p>
+<p>El proyecto finalizará con una presentación oral donde cada alumno o grupo compartirá su trabajo con el resto de la clase.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780124038182-2wqq0693q","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Bienvenidos a este proyecto del aula ATAL.</p>\n<p>A través de diferentes actividades vamos a conocer mejor nuestras historias personales, culturas, lenguas y países de origen.</p>\n<p>Trabajaremos el español como lengua de comunicación, desarrollando la expresión oral, escrita y digital mediante actividades cooperativas y el uso responsable de la tecnología.</p>\n<p>El proyecto finalizará con una presentación oral donde cada alumno o grupo compartirá su trabajo con el resto de la clase.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mpzvbfuv-fmhghl4e7</odePageId>
+      <odeBlockId>block-1780587384672-5znomiwe7</odeBlockId>
+      <blockName>Galería de imágenes</blockName>
+      <iconName>diary</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpzvbfuv-fmhghl4e7</odePageId>
+          <odeBlockId>block-1780587384672-5znomiwe7</odeBlockId>
+          <odeIdeviceId>idevice-1780587384670-mrfpqimia</odeIdeviceId>
+          <odeIdeviceTypeName>image-gallery</odeIdeviceTypeName>
+          <htmlView><![CDATA[<!-- Idevice Example template start -->
+<div class="exe-image-gallery-template">
+  <!-- Idevice content start -->
+  
+            <div class="imageGallery-IDevice">
+                <div class="imageGallery-body"><div id="imageContainer_0" class="imageContainer"> <a idevice-id="idevice-1780587384670-mrfpqimia" title="" href="{{context_path}}/content/resources/children-pointing-colorful-world-map-600nw-2540758525.webp" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/children-pointing-colorful-world-map-600nw-2540758525.webp" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div><div id="imageContainer_1" class="imageContainer"> <a idevice-id="idevice-1780587384670-mrfpqimia" title="" href="{{context_path}}/content/resources/collection-world-country-flags-circular-600w-2766215197.webp" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/collection-world-country-flags-circular-600w-2766215197.webp" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div><div id="imageContainer_2" class="imageContainer"> <a idevice-id="idevice-1780587384670-mrfpqimia" title="" href="{{context_path}}/content/resources/map-vector-illustration-multicultural-national-260nw-410279737.webp" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/map-vector-illustration-multicultural-national-260nw-410279737.webp" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div>
+                </div>
+            </div>
+  <!-- Idevice content end -->
+</div>
+<!-- Idevice Example template end -->]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780587384670-mrfpqimia","img_0":{"img":"{{context_path}}/content/resources/children-pointing-colorful-world-map-600nw-2540758525.webp","thumbnail":"{{context_path}}/content/resources/children-pointing-colorful-world-map-600nw-2540758525.webp","title":"","linktitle":"","author":"","linkauthor":"","license":""},"img_1":{"img":"{{context_path}}/content/resources/collection-world-country-flags-circular-600w-2766215197.webp","thumbnail":"{{context_path}}/content/resources/collection-world-country-flags-circular-600w-2766215197.webp","title":"","linktitle":"","author":"","linkauthor":"","license":""},"img_2":{"img":"{{context_path}}/content/resources/map-vector-illustration-multicultural-national-260nw-410279737.webp","thumbnail":"{{context_path}}/content/resources/map-vector-illustration-multicultural-national-260nw-410279737.webp","title":"","linktitle":"","author":"","linkauthor":"","license":""}}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpzvbfuy-eb9vcl00d</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Presentación del Proyecto</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Presentación del Proyecto</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Presentación del Proyecto</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Presentación del Proyecto</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpzvbfuy-eb9vcl00d</odePageId>
+      <odeBlockId>block-1780123706192-t67ynz5ps</odeBlockId>
+      <blockName>Explicación</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpzvbfuy-eb9vcl00d</odePageId>
+          <odeBlockId>block-1780123706192-t67ynz5ps</odeBlockId>
+          <odeIdeviceId>idevice-1780123706190-jk0r2r69r</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Centro de interés o temática</strong><br />El proyecto se centra en la identidad del alumnado, sus países de origen y su entorno cercano. La idea es partir de algo que les resulte cercano para facilitar la participación y el aprendizaje.</p>
+<p><strong>Nivel al que va dirigido</strong><br />Alumnado de 1º a 4º de ESO dentro del aula ATAL, entre 12 y 16 años, con niveles muy variados de competencia lingüística.</p>
+<p><strong>Temporalización aproximada</strong><br />Entre 3 y 4 semanas (unas 8-10 sesiones), adaptable según el ritmo del grupo.</p>
+<p><strong>Materia o materias implicadas</strong><br />Principalmente aula ATAL (español como segunda lengua), con posible relación con Lengua Castellana o Geografía e Historia.</p>
+<p><strong>Idioma</strong><br />El idioma principal será el español, con apoyo puntual de la lengua materna del alumnado cuando sea necesario. El darija (árabe hablado en Marruecos) inglés, bámbara o francés estarán presentes también.</p>
+<p><strong>Descripción general de lo que se pretende trabajar</strong><br />El proyecto busca que el alumnado mejore su competencia en español a través de actividades relacionadas con su propia identidad. Trabajarán en pequeños grupos para preparar una presentación sencilla sobre su país, su cultura o su historia personal. Durante el proceso realizarán tareas guiadas como buscar información, seleccionar imágenes, escribir frases sencillas y preparar una exposición oral. Siempre que sea posible se utilizarán herramientas digitales, aunque sin depender totalmente de ellas, debido a las limitaciones del contexto. El proyecto terminará con una exposición oral en la que el alumnado compartirá su trabajo con el resto de la clase.</p>
+<p><br /><strong>Justificación (basada en la práctica docente)</strong><br />Este proyecto parte de la experiencia en el aula ATAL, donde se ha observado que el alumnado participa más cuando trabaja sobre temas cercanos a su realidad. También se han tenido en cuenta las dificultades detectadas previamente, como el bajo nivel de competencia digital o la falta de dispositivos. Por eso, se han planteado actividades sencillas, guiadas y adaptadas al contexto. El trabajo cooperativo se incluye como elemento clave, ya que favorece la ayuda entre iguales y facilita la inclusión.</p>
+<p>Además, el proyecto intenta equilibrar el uso de metodologías activas con una estructura clara, para evitar la desorganización y facilitar el aprendizaje de todo el alumnado. En definitiva, se trata de una propuesta realista, adaptada al contexto del centro y pensada para mejorar tanto la competencia lingüística como la participación del alumnado. Este proyecto está pensado a partir de mi experiencia en el aula ATAL del IES Campos de Níjar. </p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780123706190-jk0r2r69r","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Centro de interés o temática</strong><br />El proyecto se centra en la identidad del alumnado, sus países de origen y su entorno cercano. La idea es partir de algo que les resulte cercano para facilitar la participación y el aprendizaje.</p>\n<p><strong>Nivel al que va dirigido</strong><br />Alumnado de 1º a 4º de ESO dentro del aula ATAL, entre 12 y 16 años, con niveles muy variados de competencia lingüística.</p>\n<p><strong>Temporalización aproximada</strong><br />Entre 3 y 4 semanas (unas 8-10 sesiones), adaptable según el ritmo del grupo.</p>\n<p><strong>Materia o materias implicadas</strong><br />Principalmente aula ATAL (español como segunda lengua), con posible relación con Lengua Castellana o Geografía e Historia.</p>\n<p><strong>Idioma</strong><br />El idioma principal será el español, con apoyo puntual de la lengua materna del alumnado cuando sea necesario. El darija (árabe hablado en Marruecos) inglés, bámbara o francés estarán presentes también.</p>\n<p><strong>Descripción general de lo que se pretende trabajar</strong><br />El proyecto busca que el alumnado mejore su competencia en español a través de actividades relacionadas con su propia identidad. Trabajarán en pequeños grupos para preparar una presentación sencilla sobre su país, su cultura o su historia personal. Durante el proceso realizarán tareas guiadas como buscar información, seleccionar imágenes, escribir frases sencillas y preparar una exposición oral. Siempre que sea posible se utilizarán herramientas digitales, aunque sin depender totalmente de ellas, debido a las limitaciones del contexto. El proyecto terminará con una exposición oral en la que el alumnado compartirá su trabajo con el resto de la clase.</p>\n<p><br /><strong>Justificación (basada en la práctica docente)</strong><br />Este proyecto parte de la experiencia en el aula ATAL, donde se ha observado que el alumnado participa más cuando trabaja sobre temas cercanos a su realidad. También se han tenido en cuenta las dificultades detectadas previamente, como el bajo nivel de competencia digital o la falta de dispositivos. Por eso, se han planteado actividades sencillas, guiadas y adaptadas al contexto. El trabajo cooperativo se incluye como elemento clave, ya que favorece la ayuda entre iguales y facilita la inclusión.</p>\n<p>Además, el proyecto intenta equilibrar el uso de metodologías activas con una estructura clara, para evitar la desorganización y facilitar el aprendizaje de todo el alumnado. En definitiva, se trata de una propuesta realista, adaptada al contexto del centro y pensada para mejorar tanto la competencia lingüística como la participación del alumnado. Este proyecto está pensado a partir de mi experiencia en el aula ATAL del IES Campos de Níjar. </p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpzvbfuz-esepc5o9w</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Protección de datos y ciudadanía digital</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Protección de datos y ciudadanía digital</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Protección de datos y ciudadanía digital</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpzvbfuz-esepc5o9w</odePageId>
+      <odeBlockId>block-1780588293799-0s8ycvwx5</odeBlockId>
+      <blockName>Cuida tu identidad digital</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpzvbfuz-esepc5o9w</odePageId>
+          <odeBlockId>block-1780588293799-0s8ycvwx5</odeBlockId>
+          <odeIdeviceId>idevice-1780588293798-q6ifibmlv</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/Cuida tu identidad digital_page-0001.jpg" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780588293798-q6ifibmlv","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/Cuida tu identidad digital_page-0001.jpg\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mpzvbfuz-esepc5o9w</odePageId>
+      <odeBlockId>block-1780588474059-6ob6cqni5</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpzvbfuz-esepc5o9w</odePageId>
+          <odeBlockId>block-1780588474059-6ob6cqni5</odeBlockId>
+          <odeIdeviceId>idevice-1780588474057-rynnkdi6h</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Uso responsable de la tecnología</strong><br />Durante este proyecto utilizaremos herramientas digitales para buscar información, crear presentaciones y compartir trabajos.</p>
+<p><strong>Por ello debemos:</strong></p>
+<p>Respetar la privacidad de las personas.<br />No publicar datos personales.<br />Utilizar contraseñas seguras.<br />Respetar los derechos de autor.<br />Citar las fuentes utilizadas.<br />Utilizar Internet de forma segura y responsable.</p>
+<p><br /><strong>Antes de publicar</strong><br />Antes de compartir imágenes o información personal pediremos autorización al profesorado.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780588474057-rynnkdi6h","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Uso responsable de la tecnología</strong><br />Durante este proyecto utilizaremos herramientas digitales para buscar información, crear presentaciones y compartir trabajos.</p>\n<p><strong>Por ello debemos:</strong></p>\n<p>Respetar la privacidad de las personas.<br />No publicar datos personales.<br />Utilizar contraseñas seguras.<br />Respetar los derechos de autor.<br />Citar las fuentes utilizadas.<br />Utilizar Internet de forma segura y responsable.</p>\n<p><br /><strong>Antes de publicar</strong><br />Antes de compartir imágenes o información personal pediremos autorización al profesorado.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpzvbfv0-9xdmmwm90</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Sesión 1. ¿Quiénes somos?</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Sesión 1. ¿Quiénes somos?</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Sesión 1. ¿Quiénes somos?</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpzvbfv0-9xdmmwm90</odePageId>
+      <odeBlockId>block-1780589604620-h2dld8ozs</odeBlockId>
+      <blockName>Actividad inicial</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpzvbfv0-9xdmmwm90</odePageId>
+          <odeBlockId>block-1780589604620-h2dld8ozs</odeBlockId>
+          <odeIdeviceId>idevice-1780589604619-20vdredb3</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Cada alumno completa una </span></span><img src="{{context_path}}/content/resources/map-vector-illustration-multicultural-national-260nw-410279737.webp" width="440" height="260" alt="" style="float: right;" /></span></span><em><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">ficha</span></span></span></span></em><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;"> sencilla:</span></span></span></span></p>
+<p><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Nombre: </span></span></span></span><br /><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">País de origen: </span></span></span></span><br /><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Idiomas que habla: </span></span></span></span><br /><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Tiempo que lleva en España: </span></span></span></span><br /><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Aficiones:</span></span></span></span><br /></p>
+<p><strong><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Agrupamiento</span></span></span></span></strong><br /><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;"> individual y gran grupo.</span></span></span></span></p>
+<p><strong><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Herramientas</span></span></span></span></strong><br /><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;"> Papel y bolígrafo.</span></span></span></span></p>
+<p><strong><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Producto</span></span></span></span></strong><br /><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;"> Ficha personal.</span></span></span></span></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780589604619-20vdredb3","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\">Cada alumno completa una </span></span><img src=\"{{context_path}}/content/resources/map-vector-illustration-multicultural-national-260nw-410279737.webp\" width=\"440\" height=\"260\" alt=\"\" style=\"float: right;\" /></span></span><em><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\">ficha</span></span></span></span></em><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\"> sencilla:</span></span></span></span></p>\n<p><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\">Nombre: </span></span></span></span><br /><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\">País de origen: </span></span></span></span><br /><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\">Idiomas que habla: </span></span></span></span><br /><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\">Tiempo que lleva en España: </span></span></span></span><br /><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\">Aficiones:</span></span></span></span><br /></p>\n<p><strong><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\">Agrupamiento</span></span></span></span></strong><br /><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\"> individual y gran grupo.</span></span></span></span></p>\n<p><strong><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\">Herramientas</span></span></span></span></strong><br /><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\"> Papel y bolígrafo.</span></span></span></span></p>\n<p><strong><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\">Producto</span></span></span></span></strong><br /><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\"> Ficha personal.</span></span></span></span></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpzvbfv1-9wyzfceiu</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Sesión 2. Mi país</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Sesión 2. Mi país</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Sesión 2. Mi país</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpzvbfv1-9wyzfceiu</odePageId>
+      <odeBlockId>block-1780589913642-t2zzp2b20</odeBlockId>
+      <blockName>Tarea</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpzvbfv1-9wyzfceiu</odePageId>
+          <odeBlockId>block-1780589913642-t2zzp2b20</odeBlockId>
+          <odeIdeviceId>idevice-1780589913640-l6x0km4ff</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Buscar</span></span></strong><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;"> información básica sobre:</span></span><img src="{{context_path}}/content/resources/children-pointing-colorful-world-map-600nw-2540758525.webp" width="560" height="374" alt="" style="float: right;" /></p>
+<p><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Capital. </span></span><br /><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Bandera. </span></span><br /><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Idioma. </span></span><br /><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Comidas típicas. </span></span><br /><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Lugares importantes.</span></span><br /></p>
+<p><strong><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Agrupamiento</span></span></strong><br /><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;"> Parejas.</span></span></p>
+<p><strong><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Herramientas</span></span></strong><br /><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;"> Google. </span></span><br /><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Imágenes de Google. </span></span><br /><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Diccionario en línea.</span></span><br /></p>
+<p><strong><span dir="auto" style="vertical-align: inherit;"></span></strong><span dir="auto" style="vertical-align: inherit;"><em><span dir="auto" style="vertical-align: inherit;">Ficha informativa </span></em><strong><span dir="auto" style="vertical-align: inherit;">del producto .</span></strong></span><br /><em><span dir="auto" style="vertical-align: inherit;"></span></em></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780589913640-l6x0km4ff","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\">Buscar</span></span></strong><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\"> información básica sobre:</span></span><img src=\"{{context_path}}/content/resources/children-pointing-colorful-world-map-600nw-2540758525.webp\" width=\"560\" height=\"374\" alt=\"\" style=\"float: right;\" /></p>\n<p><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\">Capital. </span></span><br /><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\">Bandera. </span></span><br /><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\">Idioma. </span></span><br /><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\">Comidas típicas. </span></span><br /><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\">Lugares importantes.</span></span><br /></p>\n<p><strong><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\">Agrupamiento</span></span></strong><br /><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\"> Parejas.</span></span></p>\n<p><strong><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\">Herramientas</span></span></strong><br /><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\"> Google. </span></span><br /><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\">Imágenes de Google. </span></span><br /><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\">Diccionario en línea.</span></span><br /></p>\n<p><strong><span dir=\"auto\" style=\"vertical-align: inherit;\"></span></strong><span dir=\"auto\" style=\"vertical-align: inherit;\"><em><span dir=\"auto\" style=\"vertical-align: inherit;\">Ficha informativa </span></em><strong><span dir=\"auto\" style=\"vertical-align: inherit;\">del producto .</span></strong></span><br /><em><span dir=\"auto\" style=\"vertical-align: inherit;\"></span></em></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpzvbfv2-pibwirt2g</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Sesión 3. Mi cultura</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Sesión 3. Mi cultura</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Sesión 3. Mi cultura</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpzvbfv2-pibwirt2g</odePageId>
+      <odeBlockId>block-1780590141246-9g8s3dvcf</odeBlockId>
+      <blockName>Tarea</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpzvbfv2-pibwirt2g</odePageId>
+          <odeBlockId>block-1780590141246-9g8s3dvcf</odeBlockId>
+          <odeIdeviceId>idevice-1780590141245-fv40c6x3w</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Seleccionar </strong><em>aspectos culturales</em>:<img src="{{context_path}}/content/resources/cultura-og.webp" width="445" height="334" alt="" style="float: right;" /></p>
+<p>Música.<br />Fiestas.<br />Gastronomía.<br />Tradiciones.<br /></p>
+<p><strong>Agrupamiento</strong><br />Pequeños grupos.</p>
+<p><strong>Producto</strong><br />Recopilación de <em>imágenes y textos</em>.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780590141245-fv40c6x3w","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Seleccionar </strong><em>aspectos culturales</em>:<img src=\"{{context_path}}/content/resources/cultura-og.webp\" width=\"445\" height=\"334\" alt=\"\" style=\"float: right;\" /></p>\n<p>Música.<br />Fiestas.<br />Gastronomía.<br />Tradiciones.<br /></p>\n<p><strong>Agrupamiento</strong><br />Pequeños grupos.</p>\n<p><strong>Producto</strong><br />Recopilación de <em>imágenes y textos</em>.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpzvbfv2-pfeg4j99p</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Sesión 4. Escribimos nuestro texto</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Sesión 4. Escribimos nuestro texto</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Sesión 4. Escribimos nuestro texto</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpzvbfv2-pfeg4j99p</odePageId>
+      <odeBlockId>block-1780590334459-gheyjc2qe</odeBlockId>
+      <blockName>Tarea</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpzvbfv2-pfeg4j99p</odePageId>
+          <odeBlockId>block-1780590334459-gheyjc2qe</odeBlockId>
+          <odeIdeviceId>idevice-1780590334458-xzbhwkgsd</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Tarea <img src="{{context_path}}/content/resources/images.png" width="280" height="219" alt="" style="float: right;" /></span></span></strong><br /><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;"> Redactar un texto sencillo en español.</span></span></p>
+<p><strong><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Ejemplo</span></span></strong><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;"> :</span></span></p>
+<p><em><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Soy Ahmed. Nací en Marruecos. Hablo darija y español. Mi ciudad favorita es Nador...</span></span></em><br /></p>
+<p><strong><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Agrupamiento</span></span></strong><br /><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;"> Individual con apoyo del profesor.</span></span></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780590334458-xzbhwkgsd","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\">Tarea <img src=\"{{context_path}}/content/resources/images.png\" width=\"280\" height=\"219\" alt=\"\" style=\"float: right;\" /></span></span></strong><br /><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\"> Redactar un texto sencillo en español.</span></span></p>\n<p><strong><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\">Ejemplo</span></span></strong><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\"> :</span></span></p>\n<p><em><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\">Soy Ahmed. Nací en Marruecos. Hablo darija y español. Mi ciudad favorita es Nador...</span></span></em><br /></p>\n<p><strong><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\">Agrupamiento</span></span></strong><br /><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\"> Individual con apoyo del profesor.</span></span></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpzvbfv3-jj1iin3ys</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Sesión 5. Creamos la presentación</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Sesión 5. Creamos la presentación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Sesión 5. Creamos la presentación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpzvbfv3-jj1iin3ys</odePageId>
+      <odeBlockId>block-1780590427364-duc71br86</odeBlockId>
+      <blockName>Tarea</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpzvbfv3-jj1iin3ys</odePageId>
+          <odeBlockId>block-1780590427364-duc71br86</odeBlockId>
+          <odeIdeviceId>idevice-1780590427363-ux15elcs6</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h1 style="text-align: center;"><strong><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Crear una presentación digital.</span></span></strong></h1>
+<p><strong><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Herramientas <img src="{{context_path}}/content/resources/images.jpg" width="483" height="219" alt="" style="float: right;" /></span></span></strong><br /><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;"> Canva. </span></span><br /><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Presentaciones de Google.</span></span><br /></p>
+<p><strong><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Recomendaciones</span></span></strong><br /><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;"> Poco texto. </span></span><br /><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Imágenes claras. </span></span><br /><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Buena organización.</span></span></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780590427363-ux15elcs6","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h1 style=\"text-align: center;\"><strong><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\">Crear una presentación digital.</span></span></strong></h1>\n<p><strong><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\">Herramientas <img src=\"{{context_path}}/content/resources/images.jpg\" width=\"483\" height=\"219\" alt=\"\" style=\"float: right;\" /></span></span></strong><br /><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\"> Canva. </span></span><br /><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\">Presentaciones de Google.</span></span><br /></p>\n<p><strong><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\">Recomendaciones</span></span></strong><br /><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\"> Poco texto. </span></span><br /><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\">Imágenes claras. </span></span><br /><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\">Buena organización.</span></span></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpzvbfv4-2hpc9prpt</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Sesión 6. Ensayamos</pageName>
+  <odeNavStructureOrder>8</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Sesión 6. Ensayamos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Sesión 6. Ensayamos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpzvbfv4-2hpc9prpt</odePageId>
+      <odeBlockId>block-1780590525069-pxp5vd04g</odeBlockId>
+      <blockName>Tarea</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpzvbfv4-2hpc9prpt</odePageId>
+          <odeBlockId>block-1780590525069-pxp5vd04g</odeBlockId>
+          <odeIdeviceId>idevice-1780590525067-6edj9osw9</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Practicar la exposición oral. <img src="{{context_path}}/content/resources/quc3a9evaluarduranteexposicic3b3noral-presentacic3b3n-bloggesvin.jpg" width="304" height="230" alt="" style="float: right;" /></span></span></strong></p>
+<p><strong><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Aspectos importantes</span></span></strong><br /><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;"> Hablar despacio. </span></span><br /><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Vocalizar. </span></span><br /><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Mirar al público.</span></span></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780590525067-6edj9osw9","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\">Practicar la exposición oral. <img src=\"{{context_path}}/content/resources/quc3a9evaluarduranteexposicic3b3noral-presentacic3b3n-bloggesvin.jpg\" width=\"304\" height=\"230\" alt=\"\" style=\"float: right;\" /></span></span></strong></p>\n<p><strong><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\">Aspectos importantes</span></span></strong><br /><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\"> Hablar despacio. </span></span><br /><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\">Vocalizar. </span></span><br /><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\">Mirar al público.</span></span></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpzvbfv5-jdvliaxu0</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Sesión 7. Exposición final</pageName>
+  <odeNavStructureOrder>9</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Sesión 7. Exposición final</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Sesión 7. Exposición final</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpzvbfv5-jdvliaxu0</odePageId>
+      <odeBlockId>block-1780590589318-5sjrbt4qh</odeBlockId>
+      <blockName>Producto final</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpzvbfv5-jdvliaxu0</odePageId>
+          <odeBlockId>block-1780590589318-5sjrbt4qh</odeBlockId>
+          <odeIdeviceId>idevice-1780590589316-u7ow4zwcx</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h2 style="text-align: left;"><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Presentación oral sobre: <img src="{{context_path}}/content/resources/f7ae27d3796966adf6dd87eecdb4c854.jpg" width="280" height="240" alt="" style="float: right;" /></span></span></h2>
+<p><em><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Mi historia. </span></span></em><br /><em><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Mi país. </span></span></em><br /><em><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Mi cultura.</span></span></em><br /></p>
+<p><strong><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Duración</span></span></strong><br /><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;"> 3-5 minutos.</span></span></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780590589316-u7ow4zwcx","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h2 style=\"text-align: left;\"><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\">Presentación oral sobre: <img src=\"{{context_path}}/content/resources/f7ae27d3796966adf6dd87eecdb4c854.jpg\" width=\"280\" height=\"240\" alt=\"\" style=\"float: right;\" /></span></span></h2>\n<p><em><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\">Mi historia. </span></span></em><br /><em><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\">Mi país. </span></span></em><br /><em><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\">Mi cultura.</span></span></em><br /></p>\n<p><strong><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\">Duración</span></span></strong><br /><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\"> 3-5 minutos.</span></span></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpzvbfv5-4puepj3v6</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Recursos</pageName>
+  <odeNavStructureOrder>10</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Recursos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Recursos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpzvbfv5-4puepj3v6</odePageId>
+      <odeBlockId>block-1780590890459-t0478jsvj</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpzvbfv5-4puepj3v6</odePageId>
+          <odeBlockId>block-1780590890459-t0478jsvj</odeBlockId>
+          <odeIdeviceId>idevice-1780590890458-lcj74khbe</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">En esta recopilación he reunido herramientas y recursos digitales que pueden ayudaros durante el desarrollo del proyecto final. Los recursos incluidos permiten trabajar la expresión oral y escrita, la creatividad, la comprensión visual y la competencia digital de una forma más motivadora y adaptada a tus necesidades.</span></span></p>
+<p><a href="https://padlet.com/jferped106/recursos-9g3k0op665ltdi57"><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">https://padlet.com/jferped106/recursos-9g3k0op665ltdi57</span></span></a></p>
+<p>Esta recopilación incluye algunas de las herramientas digitales que se utilizan habitualmente en la práctica docente diaria. Hay aplicaciones relacionadas con la organización del aula, la comunicación, la creación de materiales, la evaluación y la atención a la diversidad.</p>
+<p><a href="https://www.symbaloo.com/mix/herramientas-digitales-z1va">https://www.symbaloo.com/mix/herramientas-digitales-z1va</a></p>
+<p></p>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780590890458-lcj74khbe","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\">En esta recopilación he reunido herramientas y recursos digitales que pueden ayudaros durante el desarrollo del proyecto final. Los recursos incluidos permiten trabajar la expresión oral y escrita, la creatividad, la comprensión visual y la competencia digital de una forma más motivadora y adaptada a tus necesidades.</span></span></p>\n<p><a href=\"https://padlet.com/jferped106/recursos-9g3k0op665ltdi57\"><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\">https://padlet.com/jferped106/recursos-9g3k0op665ltdi57</span></span></a></p>\n<p>Esta recopilación incluye algunas de las herramientas digitales que se utilizan habitualmente en la práctica docente diaria. Hay aplicaciones relacionadas con la organización del aula, la comunicación, la creación de materiales, la evaluación y la atención a la diversidad.</p>\n<p><a href=\"https://www.symbaloo.com/mix/herramientas-digitales-z1va\">https://www.symbaloo.com/mix/herramientas-digitales-z1va</a></p>\n<p></p>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpzvbfv6-rhbtqtzld</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Evaluación</pageName>
+  <odeNavStructureOrder>11</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpzvbfv6-rhbtqtzld</odePageId>
+      <odeBlockId>block-1780591605172-zesvikbqr</odeBlockId>
+      <blockName>Lista de cotejo</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpzvbfv6-rhbtqtzld</odePageId>
+          <odeBlockId>block-1780591605172-zesvikbqr</odeBlockId>
+          <odeIdeviceId>idevice-1780591605170-34epfovid</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><br /></p>
+<table border="1" style="width: 100.036%; height: 322.172px; background-color: #e67e23; border-color: #bfedd2; border-style: double;">
+<tbody>
+<tr style="height: 37.7969px;">
+<td style="width: 32.4163%; text-align: center; height: 37.7969px;"><strong>Indicadores </strong></td>
+<td style="width: 17.674%; text-align: center; height: 37.7969px;"><em><strong>Sí </strong></em></td>
+<td style="width: 25.0452%; text-align: center; height: 37.7969px;"><em><strong>En proceso</strong></em></td>
+<td style="width: 24.863%; text-align: center; height: 37.7969px;"><em><strong>No</strong></em></td>
+</tr>
+<tr style="height: 37.7969px;">
+<td style="width: 32.4163%; height: 37.7969px;">Participa activamente </td>
+<td style="width: 17.674%; height: 37.7969px;"><br /></td>
+<td style="width: 25.0452%; height: 37.7969px;"><br /></td>
+<td style="width: 24.863%; height: 37.7969px;"><br /></td>
+</tr>
+<tr style="height: 37.7969px;">
+<td style="width: 32.4163%; height: 37.7969px;">Respeta las normas digitales </td>
+<td style="width: 17.674%; height: 37.7969px;"><br /></td>
+<td style="width: 25.0452%; height: 37.7969px;"><br /></td>
+<td style="width: 24.863%; height: 37.7969px;"><br /></td>
+</tr>
+<tr style="height: 37.7969px;">
+<td style="width: 32.4163%; height: 37.7969px;">Trabaja de forma cooperativa </td>
+<td style="width: 17.674%; height: 37.7969px;"><br /></td>
+<td style="width: 25.0452%; height: 37.7969px;"><br /></td>
+<td style="width: 24.863%; height: 37.7969px;"><br /></td>
+</tr>
+<tr style="height: 66.5938px;">
+<td style="width: 32.4163%; height: 66.5938px;">Utiliza correctamente las aplicaciones </td>
+<td style="width: 17.674%; height: 66.5938px;"><br /></td>
+<td style="width: 25.0452%; height: 66.5938px;"><br /></td>
+<td style="width: 24.863%; height: 66.5938px;"><br /></td>
+</tr>
+<tr style="height: 66.5938px;">
+<td style="width: 32.4163%; height: 66.5938px;">Finaliza las tareas propuestas </td>
+<td style="width: 17.674%; height: 66.5938px;"><br /></td>
+<td style="width: 25.0452%; height: 66.5938px;"><br /></td>
+<td style="width: 24.863%; height: 66.5938px;"><br /></td>
+</tr>
+<tr style="height: 37.7969px;">
+<td style="width: 32.4163%; height: 37.7969px;">Muestra interés y autonomía </td>
+<td style="width: 17.674%; height: 37.7969px;"><br /></td>
+<td style="width: 25.0452%; height: 37.7969px;"><br /></td>
+<td style="width: 24.863%; height: 37.7969px;"></td>
+</tr>
+</tbody>
+</table>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780591605170-34epfovid","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><br /></p>\n<table border=\"1\" style=\"width: 100.036%; height: 322.172px; background-color: #e67e23; border-color: #bfedd2; border-style: double;\">\n<tbody>\n<tr style=\"height: 37.7969px;\">\n<td style=\"width: 32.4163%; text-align: center; height: 37.7969px;\"><strong>Indicadores </strong></td>\n<td style=\"width: 17.674%; text-align: center; height: 37.7969px;\"><em><strong>Sí </strong></em></td>\n<td style=\"width: 25.0452%; text-align: center; height: 37.7969px;\"><em><strong>En proceso</strong></em></td>\n<td style=\"width: 24.863%; text-align: center; height: 37.7969px;\"><em><strong>No</strong></em></td>\n</tr>\n<tr style=\"height: 37.7969px;\">\n<td style=\"width: 32.4163%; height: 37.7969px;\">Participa activamente </td>\n<td style=\"width: 17.674%; height: 37.7969px;\"><br /></td>\n<td style=\"width: 25.0452%; height: 37.7969px;\"><br /></td>\n<td style=\"width: 24.863%; height: 37.7969px;\"><br /></td>\n</tr>\n<tr style=\"height: 37.7969px;\">\n<td style=\"width: 32.4163%; height: 37.7969px;\">Respeta las normas digitales </td>\n<td style=\"width: 17.674%; height: 37.7969px;\"><br /></td>\n<td style=\"width: 25.0452%; height: 37.7969px;\"><br /></td>\n<td style=\"width: 24.863%; height: 37.7969px;\"><br /></td>\n</tr>\n<tr style=\"height: 37.7969px;\">\n<td style=\"width: 32.4163%; height: 37.7969px;\">Trabaja de forma cooperativa </td>\n<td style=\"width: 17.674%; height: 37.7969px;\"><br /></td>\n<td style=\"width: 25.0452%; height: 37.7969px;\"><br /></td>\n<td style=\"width: 24.863%; height: 37.7969px;\"><br /></td>\n</tr>\n<tr style=\"height: 66.5938px;\">\n<td style=\"width: 32.4163%; height: 66.5938px;\">Utiliza correctamente las aplicaciones </td>\n<td style=\"width: 17.674%; height: 66.5938px;\"><br /></td>\n<td style=\"width: 25.0452%; height: 66.5938px;\"><br /></td>\n<td style=\"width: 24.863%; height: 66.5938px;\"><br /></td>\n</tr>\n<tr style=\"height: 66.5938px;\">\n<td style=\"width: 32.4163%; height: 66.5938px;\">Finaliza las tareas propuestas </td>\n<td style=\"width: 17.674%; height: 66.5938px;\"><br /></td>\n<td style=\"width: 25.0452%; height: 66.5938px;\"><br /></td>\n<td style=\"width: 24.863%; height: 66.5938px;\"><br /></td>\n</tr>\n<tr style=\"height: 37.7969px;\">\n<td style=\"width: 32.4163%; height: 37.7969px;\">Muestra interés y autonomía </td>\n<td style=\"width: 17.674%; height: 37.7969px;\"><br /></td>\n<td style=\"width: 25.0452%; height: 37.7969px;\"><br /></td>\n<td style=\"width: 24.863%; height: 37.7969px;\"></td>\n</tr>\n</tbody>\n</table>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mpzvbfv6-rhbtqtzld</odePageId>
+      <odeBlockId>block-1780592570318-du6ftfa6a</odeBlockId>
+      <blockName>Diana de autoevaluación</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpzvbfv6-rhbtqtzld</odePageId>
+          <odeBlockId>block-1780592570318-du6ftfa6a</odeBlockId>
+          <odeIdeviceId>idevice-1780592570318-upg5xcznu</odeIdeviceId>
+          <odeIdeviceTypeName>image-gallery</odeIdeviceTypeName>
+          <htmlView><![CDATA[<!-- Idevice Example template start -->
+<div class="exe-image-gallery-template">
+  <!-- Idevice content start -->
+  
+            <div class="imageGallery-IDevice">
+                <div class="imageGallery-body"><div id="imageContainer_0" class="imageContainer"> <a idevice-id="idevice-1780592570318-upg5xcznu" title="Diana de autoevaluación" href="{{context_path}}/content/resources/Captura de pantalla 2026-05-28 220433.png" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/Captura de pantalla 2026-05-28 220433.png" height="128" width="128" title="Diana de autoevaluación" alt="Diana de autoevaluación" titlelink="" author="Juanjo Fernández" authorlink="" license="" licenselink=""/>  </div> </a></div>
+                </div>
+            </div>
+  <!-- Idevice content end -->
+</div>
+<!-- Idevice Example template end -->]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780592570318-upg5xcznu","img_0":{"img":"{{context_path}}/content/resources/Captura de pantalla 2026-05-28 220433.png","thumbnail":"{{context_path}}/content/resources/Captura de pantalla 2026-05-28 220433.png","title":"Diana de autoevaluación","linktitle":"","author":"Juanjo Fernández","linkauthor":"","license":""}}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mpzvbfv6-rhbtqtzld</odePageId>
+      <odeBlockId>block-1780591171358-b8azx0ab2</odeBlockId>
+      <blockName>Rúbrica de evaluación</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpzvbfv6-rhbtqtzld</odePageId>
+          <odeBlockId>block-1780591171358-b8azx0ab2</odeBlockId>
+          <odeIdeviceId>idevice-1780591171358-9bu3o1oys</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <table style="background-color: #f1c40f; border-color: #2dc26b; border-style: inset; float: right;">
+<tbody>
+<tr>
+<td>
+<p><strong>Aspecto evaluado</strong></p>
+</td>
+<td>
+<p><strong>Excelente</strong></p>
+</td>
+<td>
+<p><strong>Adecuado</strong></p>
+</td>
+<td>
+<p><strong>En proceso</strong></p>
+</td>
+<td>
+<p><strong>Necesita mejorar</strong></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>Expresión oral y escrita</strong></p>
+</td>
+<td>
+<p>Se comunica con claridad y seguridad</p>
+</td>
+<td>
+<p>Se comunica correctamente</p>
+</td>
+<td>
+<p>Presenta algunas dificultades</p>
+</td>
+<td>
+<p>Tiene muchas dificultades</p>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>Uso de herramientas digitales</strong></p>
+</td>
+<td>
+<p>Usa las herramientas con autonomía</p>
+</td>
+<td>
+<p>Necesita poca ayuda</p>
+</td>
+<td>
+<p>Necesita ayuda frecuente</p>
+</td>
+<td>
+<p>No logra utilizarlas</p>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>Organización del contenido</strong></p>
+</td>
+<td>
+<p>Información clara y ordenada</p>
+</td>
+<td>
+<p>Bastante organizada</p>
+</td>
+<td>
+<p>Poco organizada</p>
+</td>
+<td>
+<p>Información confusa</p>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>Trabajo cooperativo</strong></p>
+</td>
+<td>
+<p>Participa activamente y ayuda</p>
+</td>
+<td>
+<p>Participa correctamente</p>
+</td>
+<td>
+<p>Participación irregular</p>
+</td>
+<td>
+<p>Apenas participa</p>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>Uso responsable de tecnología</strong></p>
+</td>
+<td>
+<p>Respeta normas y fuentes</p>
+</td>
+<td>
+<p>Comete pocos errores</p>
+</td>
+<td>
+<p>Necesita recordatorios</p>
+</td>
+<td>
+<p>Uso inadecuado</p>
+</td>
+</tr>
+</tbody>
+</table>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780591171358-9bu3o1oys","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<table style=\"background-color: #f1c40f; border-color: #2dc26b; border-style: inset; float: right;\">\n<tbody>\n<tr>\n<td>\n<p><strong>Aspecto evaluado</strong></p>\n</td>\n<td>\n<p><strong>Excelente</strong></p>\n</td>\n<td>\n<p><strong>Adecuado</strong></p>\n</td>\n<td>\n<p><strong>En proceso</strong></p>\n</td>\n<td>\n<p><strong>Necesita mejorar</strong></p>\n</td>\n</tr>\n<tr>\n<td>\n<p><strong>Expresión oral y escrita</strong></p>\n</td>\n<td>\n<p>Se comunica con claridad y seguridad</p>\n</td>\n<td>\n<p>Se comunica correctamente</p>\n</td>\n<td>\n<p>Presenta algunas dificultades</p>\n</td>\n<td>\n<p>Tiene muchas dificultades</p>\n</td>\n</tr>\n<tr>\n<td>\n<p><strong>Uso de herramientas digitales</strong></p>\n</td>\n<td>\n<p>Usa las herramientas con autonomía</p>\n</td>\n<td>\n<p>Necesita poca ayuda</p>\n</td>\n<td>\n<p>Necesita ayuda frecuente</p>\n</td>\n<td>\n<p>No logra utilizarlas</p>\n</td>\n</tr>\n<tr>\n<td>\n<p><strong>Organización del contenido</strong></p>\n</td>\n<td>\n<p>Información clara y ordenada</p>\n</td>\n<td>\n<p>Bastante organizada</p>\n</td>\n<td>\n<p>Poco organizada</p>\n</td>\n<td>\n<p>Información confusa</p>\n</td>\n</tr>\n<tr>\n<td>\n<p><strong>Trabajo cooperativo</strong></p>\n</td>\n<td>\n<p>Participa activamente y ayuda</p>\n</td>\n<td>\n<p>Participa correctamente</p>\n</td>\n<td>\n<p>Participación irregular</p>\n</td>\n<td>\n<p>Apenas participa</p>\n</td>\n</tr>\n<tr>\n<td>\n<p><strong>Uso responsable de tecnología</strong></p>\n</td>\n<td>\n<p>Respeta normas y fuentes</p>\n</td>\n<td>\n<p>Comete pocos errores</p>\n</td>\n<td>\n<p>Necesita recordatorios</p>\n</td>\n<td>\n<p>Uso inadecuado</p>\n</td>\n</tr>\n</tbody>\n</table>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpzvbfv7-j5gsfhsz2</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Guía didáctica</pageName>
+  <odeNavStructureOrder>12</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Guía didáctica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Guía didáctica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpzvbfv7-j5gsfhsz2</odePageId>
+      <odeBlockId>block-1780592890069-3cqbeb8kq</odeBlockId>
+      <blockName>GUÍA DIDÁCTICA</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpzvbfv7-j5gsfhsz2</odePageId>
+          <odeBlockId>block-1780592890069-3cqbeb8kq</odeBlockId>
+          <odeIdeviceId>idevice-1780592890068-gsn75pipi</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>1. Datos generales del proyecto</strong></p>
+<p><br />Título: Contamos quiénes somos: historias, culturas y palabras</p>
+<p>Etapa educativa: Educación Secundaria Obligatoria (ESO)</p>
+<p>Destinatarios: Alumnado ATAL de 1º a 4º de ESO</p>
+<p>Centro: IES Campos de Níjar</p>
+<p>Temporalización: 8 sesiones (4 semanas aproximadamente)</p>
+<p>Área: Aula Temporal de Adaptación Lingüística (ATAL)</p>
+<p>Metodología principal: Aprendizaje Basado en Proyectos (ABP), aprendizaje cooperativo y uso responsable de tecnologías digitales.</p>
+<p> <br /><strong>2. Justificación</strong><br />Este proyecto nace de la necesidad de favorecer la inclusión lingüística y social del alumnado extranjero que se incorpora al sistema educativo español. La experiencia diaria en el aula ATAL demuestra que el alumnado participa con mayor motivación cuando trabaja sobre aspectos relacionados con su propia identidad, su cultura y sus experiencias personales. Por ello, se plantea una situación de aprendizaje centrada en la elaboración de una presentación digital sobre su país de origen, su historia personal o elementos culturales significativos, utilizando el español como lengua de comunicación.</p>
+<p>Además de mejorar la competencia lingüística, el proyecto fomenta el respeto intercultural, la convivencia, la competencia digital y la expresión oral.</p>
+<p> <br /><strong>3. Producto final</strong><br />Cada alumno o grupo elaborará una presentación digital titulada:</p>
+<p>"Contamos quiénes somos"</p>
+<p>La presentación incluirá:</p>
+<p>Datos básicos sobre su país de origen.<br />Localización geográfica.<br />Lenguas que se hablan.<br />Tradiciones y costumbres.<br />Gastronomía.<br />Música.<br />Experiencias personales o familiares.<br />Imágenes seleccionadas por el alumnado.<br />Finalmente realizarán una exposición oral ante sus compañeros.</p>
+<p> <br /><strong>4. Objetivos de aprendizaje</strong><br />El alumnado será capaz de:</p>
+<p>Comprender y producir textos sencillos en español.<br />Buscar y seleccionar información relevante.<br />Utilizar herramientas digitales básicas.<br />Trabajar cooperativamente.<br />Preparar una exposición oral.<br />Valorar la diversidad cultural presente en el aula.<br />Utilizar la tecnología de forma responsable y segura.<br /> <br /><strong>5. Metodología</strong><br />La metodología utilizada se basa en:</p>
+<p><em>Aprendizaje Basado en Proyectos</em><br />El alumnado aprende elaborando un producto real y significativo.</p>
+<p><em>Aprendizaje Cooperativo</em><br />Se favorece la ayuda entre iguales mediante agrupamientos flexibles.</p>
+<p><em>Atención a la diversidad</em><br />Las actividades están adaptadas a distintos niveles de competencia lingüística.</p>
+<p><em>DUA (Diseño Universal para el Aprendizaje)</em><br />Se ofrecen múltiples formas de:</p>
+<p>Acceder a la información.<br />Expresar lo aprendido.<br />Participar en las actividades.<br /> <br /><strong>6. Organización temporal</strong><br /><em>Sesión 1. ¿Quiénes somos?</em><br />Actividades<br />Presentación del proyecto.<br />Conversación guiada sobre países de origen.<br />Elaboración de mapa cultural del aula.<br />Agrupamiento<br />Gran grupo.</p>
+<p>Espacio<br />Aula ATAL.</p>
+<p>Recursos<br />Pizarra digital y mapa del mundo.</p>
+<p> <br /><em>Sesión 2. Buscamos información</em><br />Actividades<br />Localización del país.<br />Búsqueda guiada de información.<br />Agrupamiento<br />Parejas.</p>
+<p>Espacio<br />Aula ATAL o aula TIC.</p>
+<p>Recursos<br />Ordenadores y tablets.</p>
+<p> <br /><em>Sesión 3. Seleccionamos información</em><br />Actividades<br />Lectura de textos.<br />Selección de información relevante.<br />Agrupamiento<br />Parejas.</p>
+<p>Recursos<br />Google, Wikipedia adaptada, Canva.</p>
+<p> <br /><em>Sesión 4. Escribimos nuestro borrador</em><br />Actividades<br />Redacción de frases sencillas.<br />Corrección guiada.<br />Agrupamiento<br />Individual con apoyo del docente.</p>
+<p> <br /><em>Sesión 5. Diseñamos la presentación</em><br />Actividades<br />Elaboración de presentación digital.<br />Herramientas<br />Canva<br />PowerPoint<br />Google Slides<br /> <br /><em>Sesión 6. Ensayo oral</em><br />Actividades<br />Práctica de la exposición.<br />Corrección de pronunciación.<br />Agrupamiento<br />Pequeños grupos.</p>
+<p> <br /><em>Sesión 7. Exposición final</em><br />Actividades<br />Presentación de trabajos.<br />Agrupamiento<br />Gran grupo.</p>
+<p> <br /><em>Sesión 8. Evaluación y reflexión</em><br />Actividades<br />Autoevaluación.<br />Coevaluación.<br />Reflexión final.<br /> <br /><strong>7. Organización espacial</strong><br />Se utilizarán diferentes espacios:</p>
+<p>Aula ATAL.<br />Aula TIC (si está disponible).<br />Biblioteca.<br />Aula ordinaria para exposiciones.<br />La disposición del mobiliario será flexible para facilitar el trabajo cooperativo.</p>
+<p> <br />8. Agrupamientos<br />Durante el proyecto se emplearán:</p>
+<p>Trabajo individual.<br />Parejas.<br />Pequeños grupos.<br />Gran grupo.<br />Estos agrupamientos facilitarán la inclusión y el aprendizaje entre iguales.</p>
+<p> <br /><strong>9. Tecnologías digitales utilizadas</strong><br />El alumnado utilizará de forma responsable:</p>
+<p>Canva.<br />Google Imágenes.<br />Google Slides.<br />PowerPoint.<br />Google Drive.<br />Se trabajarán aspectos relacionados con:</p>
+<p>Seguridad digital.<br />Protección de datos.<br />Uso responsable de imágenes.<br />Respeto a la propiedad intelectual.<br /> <br /><strong>10. Evaluación</strong><br />La evaluación será:</p>
+<p>Inicial<br />Conversación sobre conocimientos previos.</p>
+<p>Formativa<br />Observación continua durante el desarrollo de las tareas.</p>
+<p>Final<br />Valoración del producto final y exposición oral.</p>
+<p> <br /><strong>11. Instrumentos de evaluación</strong><br />Rúbrica de la presentación final<br />Permitirá evaluar:</p>
+<p>Contenido.<br />Organización.<br />Expresión oral.<br />Uso del español.<br />Uso de imágenes.<br />Participación.<br />Lista de cotejo<br />Permitirá verificar:</p>
+<p>Participación.<br />Entrega de tareas.<br />Trabajo cooperativo.<br />Uso adecuado de herramientas digitales.<br />Diana de autoevaluación<br />Permitirá al alumnado reflexionar sobre:</p>
+<p>Lo aprendido.<br />Dificultades encontradas.<br />Participación.<br />Uso de la tecnología.<br /> <br /><strong>12. Atención a la diversidad</strong><br />Se contemplan medidas como:</p>
+<p>Adaptación lingüística de materiales.<br />Uso de imágenes y apoyos visuales.<br />Trabajo cooperativo.<br />Flexibilidad temporal.<br />Diferentes niveles de dificultad.<br /> <br /><strong>13. Relación entre tareas y criterios de evaluación</strong><br />Tarea<br />Criterio de evaluación<br />Búsqueda de información<br />Comprender y seleccionar información relevante<br />Elaboración de textos<br />Producir textos sencillos en español<br />Diseño de presentación<br />Utilizar herramientas digitales de forma adecuada<br />Exposición oral<br />Expresarse oralmente con claridad<br />Trabajo cooperativo<br />Participar activamente en tareas grupales<br /> <br /><strong>14. Observaciones para el profesorado</strong><br />Esta propuesta puede adaptarse fácilmente a distintos niveles lingüísticos y a grupos heterogéneos. Se recomienda priorizar la participación y la comunicación efectiva frente a la corrección lingüística absoluta, especialmente en alumnado recién incorporado al sistema educativo.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780592890068-gsn75pipi","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>1. Datos generales del proyecto</strong></p>\n<p><br />Título: Contamos quiénes somos: historias, culturas y palabras</p>\n<p>Etapa educativa: Educación Secundaria Obligatoria (ESO)</p>\n<p>Destinatarios: Alumnado ATAL de 1º a 4º de ESO</p>\n<p>Centro: IES Campos de Níjar</p>\n<p>Temporalización: 8 sesiones (4 semanas aproximadamente)</p>\n<p>Área: Aula Temporal de Adaptación Lingüística (ATAL)</p>\n<p>Metodología principal: Aprendizaje Basado en Proyectos (ABP), aprendizaje cooperativo y uso responsable de tecnologías digitales.</p>\n<p> <br /><strong>2. Justificación</strong><br />Este proyecto nace de la necesidad de favorecer la inclusión lingüística y social del alumnado extranjero que se incorpora al sistema educativo español. La experiencia diaria en el aula ATAL demuestra que el alumnado participa con mayor motivación cuando trabaja sobre aspectos relacionados con su propia identidad, su cultura y sus experiencias personales. Por ello, se plantea una situación de aprendizaje centrada en la elaboración de una presentación digital sobre su país de origen, su historia personal o elementos culturales significativos, utilizando el español como lengua de comunicación.</p>\n<p>Además de mejorar la competencia lingüística, el proyecto fomenta el respeto intercultural, la convivencia, la competencia digital y la expresión oral.</p>\n<p> <br /><strong>3. Producto final</strong><br />Cada alumno o grupo elaborará una presentación digital titulada:</p>\n<p>\"Contamos quiénes somos\"</p>\n<p>La presentación incluirá:</p>\n<p>Datos básicos sobre su país de origen.<br />Localización geográfica.<br />Lenguas que se hablan.<br />Tradiciones y costumbres.<br />Gastronomía.<br />Música.<br />Experiencias personales o familiares.<br />Imágenes seleccionadas por el alumnado.<br />Finalmente realizarán una exposición oral ante sus compañeros.</p>\n<p> <br /><strong>4. Objetivos de aprendizaje</strong><br />El alumnado será capaz de:</p>\n<p>Comprender y producir textos sencillos en español.<br />Buscar y seleccionar información relevante.<br />Utilizar herramientas digitales básicas.<br />Trabajar cooperativamente.<br />Preparar una exposición oral.<br />Valorar la diversidad cultural presente en el aula.<br />Utilizar la tecnología de forma responsable y segura.<br /> <br /><strong>5. Metodología</strong><br />La metodología utilizada se basa en:</p>\n<p><em>Aprendizaje Basado en Proyectos</em><br />El alumnado aprende elaborando un producto real y significativo.</p>\n<p><em>Aprendizaje Cooperativo</em><br />Se favorece la ayuda entre iguales mediante agrupamientos flexibles.</p>\n<p><em>Atención a la diversidad</em><br />Las actividades están adaptadas a distintos niveles de competencia lingüística.</p>\n<p><em>DUA (Diseño Universal para el Aprendizaje)</em><br />Se ofrecen múltiples formas de:</p>\n<p>Acceder a la información.<br />Expresar lo aprendido.<br />Participar en las actividades.<br /> <br /><strong>6. Organización temporal</strong><br /><em>Sesión 1. ¿Quiénes somos?</em><br />Actividades<br />Presentación del proyecto.<br />Conversación guiada sobre países de origen.<br />Elaboración de mapa cultural del aula.<br />Agrupamiento<br />Gran grupo.</p>\n<p>Espacio<br />Aula ATAL.</p>\n<p>Recursos<br />Pizarra digital y mapa del mundo.</p>\n<p> <br /><em>Sesión 2. Buscamos información</em><br />Actividades<br />Localización del país.<br />Búsqueda guiada de información.<br />Agrupamiento<br />Parejas.</p>\n<p>Espacio<br />Aula ATAL o aula TIC.</p>\n<p>Recursos<br />Ordenadores y tablets.</p>\n<p> <br /><em>Sesión 3. Seleccionamos información</em><br />Actividades<br />Lectura de textos.<br />Selección de información relevante.<br />Agrupamiento<br />Parejas.</p>\n<p>Recursos<br />Google, Wikipedia adaptada, Canva.</p>\n<p> <br /><em>Sesión 4. Escribimos nuestro borrador</em><br />Actividades<br />Redacción de frases sencillas.<br />Corrección guiada.<br />Agrupamiento<br />Individual con apoyo del docente.</p>\n<p> <br /><em>Sesión 5. Diseñamos la presentación</em><br />Actividades<br />Elaboración de presentación digital.<br />Herramientas<br />Canva<br />PowerPoint<br />Google Slides<br /> <br /><em>Sesión 6. Ensayo oral</em><br />Actividades<br />Práctica de la exposición.<br />Corrección de pronunciación.<br />Agrupamiento<br />Pequeños grupos.</p>\n<p> <br /><em>Sesión 7. Exposición final</em><br />Actividades<br />Presentación de trabajos.<br />Agrupamiento<br />Gran grupo.</p>\n<p> <br /><em>Sesión 8. Evaluación y reflexión</em><br />Actividades<br />Autoevaluación.<br />Coevaluación.<br />Reflexión final.<br /> <br /><strong>7. Organización espacial</strong><br />Se utilizarán diferentes espacios:</p>\n<p>Aula ATAL.<br />Aula TIC (si está disponible).<br />Biblioteca.<br />Aula ordinaria para exposiciones.<br />La disposición del mobiliario será flexible para facilitar el trabajo cooperativo.</p>\n<p> <br />8. Agrupamientos<br />Durante el proyecto se emplearán:</p>\n<p>Trabajo individual.<br />Parejas.<br />Pequeños grupos.<br />Gran grupo.<br />Estos agrupamientos facilitarán la inclusión y el aprendizaje entre iguales.</p>\n<p> <br /><strong>9. Tecnologías digitales utilizadas</strong><br />El alumnado utilizará de forma responsable:</p>\n<p>Canva.<br />Google Imágenes.<br />Google Slides.<br />PowerPoint.<br />Google Drive.<br />Se trabajarán aspectos relacionados con:</p>\n<p>Seguridad digital.<br />Protección de datos.<br />Uso responsable de imágenes.<br />Respeto a la propiedad intelectual.<br /> <br /><strong>10. Evaluación</strong><br />La evaluación será:</p>\n<p>Inicial<br />Conversación sobre conocimientos previos.</p>\n<p>Formativa<br />Observación continua durante el desarrollo de las tareas.</p>\n<p>Final<br />Valoración del producto final y exposición oral.</p>\n<p> <br /><strong>11. Instrumentos de evaluación</strong><br />Rúbrica de la presentación final<br />Permitirá evaluar:</p>\n<p>Contenido.<br />Organización.<br />Expresión oral.<br />Uso del español.<br />Uso de imágenes.<br />Participación.<br />Lista de cotejo<br />Permitirá verificar:</p>\n<p>Participación.<br />Entrega de tareas.<br />Trabajo cooperativo.<br />Uso adecuado de herramientas digitales.<br />Diana de autoevaluación<br />Permitirá al alumnado reflexionar sobre:</p>\n<p>Lo aprendido.<br />Dificultades encontradas.<br />Participación.<br />Uso de la tecnología.<br /> <br /><strong>12. Atención a la diversidad</strong><br />Se contemplan medidas como:</p>\n<p>Adaptación lingüística de materiales.<br />Uso de imágenes y apoyos visuales.<br />Trabajo cooperativo.<br />Flexibilidad temporal.<br />Diferentes niveles de dificultad.<br /> <br /><strong>13. Relación entre tareas y criterios de evaluación</strong><br />Tarea<br />Criterio de evaluación<br />Búsqueda de información<br />Comprender y seleccionar información relevante<br />Elaboración de textos<br />Producir textos sencillos en español<br />Diseño de presentación<br />Utilizar herramientas digitales de forma adecuada<br />Exposición oral<br />Expresarse oralmente con claridad<br />Trabajo cooperativo<br />Participar activamente en tareas grupales<br /> <br /><strong>14. Observaciones para el profesorado</strong><br />Esta propuesta puede adaptarse fácilmente a distintos niveles lingüísticos y a grupos heterogéneos. Se recomienda priorizar la participación y la comunicación efectiva frente a la corrección lingüística absoluta, especialmente en alumnado recién incorporado al sistema educativo.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
